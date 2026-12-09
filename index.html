@@ -1,51 +1,406 @@
-<!DOCTYPE html>
 
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Where Was I? Privacy Policy</title>
+    <title>Where Was I? - Privacy Policy</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 
+                         "Segoe UI", "Malgun Gothic", sans-serif;
+            background: #f5f7fa;
+            color: #333;
+            line-height: 1.8;
+            margin: 0;
+            padding: 24px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 24px auto;
+            padding: 40px;
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+        }
+
+        .language-switch {
+            display: flex;
+            justify-content: flex-end;
+            gap: 8px;
+            margin-bottom: 24px;
+        }
+
+        button {
+            padding: 8px 16px;
+            border: 1px solid #d1d5db;
+            border-radius: 8px;
+            background: #fff;
+            color: #555;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        button.active {
+            background: #2563eb;
+            border-color: #2563eb;
+            color: #fff;
+        }
+
+        h1 {
+            font-size: 28px;
+            color: #1e293b;
+            margin: 0 0 8px;
+        }
+
+        h2 {
+            font-size: 19px;
+            color: #1e293b;
+            margin-top: 30px;
+            margin-bottom: 8px;
+        }
+
+        p {
+            margin: 8px 0;
+        }
+
+        .app-name {
+            color: #2563eb;
+            font-weight: 600;
+        }
+
+        .date {
+            font-size: 13px;
+            color: #64748b;
+            margin-bottom: 24px;
+        }
+
+        a {
+            color: #2563eb;
+            overflow-wrap: anywhere;
+        }
+
+        footer {
+            border-top: 1px solid #e2e8f0;
+            text-align: center;
+            margin-top: 36px;
+            padding-top: 20px;
+            font-size: 13px;
+            color: #64748b;
+        }
+
+        [hidden] {
+            display: none !important;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 12px;
+            }
+
+            .container {
+                margin: 0 auto;
+                padding: 24px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
 </head>
 <body>
-    <h1>Privacy Policy</h1>
 
-```
-<p>Last updated: June 2026</p>
+<div class="container">
 
-<p>
-    Where Was I? ("the App") helps users record and review locations they have visited.
-</p>
+    <nav class="language-switch" aria-label="Language">
+        <button id="btn-en" class="active"
+                aria-pressed="true"
+                onclick="setLanguage('en')">
+            English
+        </button>
 
-<h2>Information We Collect</h2>
-<p>
-    The App may collect location information provided by your device when you choose to record a place.
-</p>
+        <button id="btn-ko"
+                aria-pressed="false"
+                onclick="setLanguage('ko')">
+            한국어
+        </button>
+    </nav>
 
-<h2>How Information Is Used</h2>
-<p>
-    Location data is used solely to provide the App's core functionality, including displaying and managing your saved places.
-</p>
+    <!-- English -->
+    <main id="en" lang="en">
 
-<h2>Data Storage</h2>
-<p>
-    Location records are stored locally on your device unless you choose to export or back up your data.
-</p>
+        <div class="app-name">Where Was I?</div>
+        <h1>Privacy Policy</h1>
+        <p class="date">Last updated: December 9, 2026</p>
 
-<h2>Third-Party Services</h2>
-<p>
-    The App may use Google Maps Platform and Google AdMob services. These services may collect information in accordance with their own privacy policies.
-</p>
+        <p>
+            DecafSoft respects your privacy.
+            This Privacy Policy explains how Where Was I?
+            ("the App") handles your information.
+        </p>
 
-<h2>Data Sharing</h2>
-<p>
-    The App does not sell or share your personal information with third parties.
-</p>
+        <h2>1. Information Collection and Use</h2>
+        <p>
+            The App accesses your device's location when you
+            choose to save a place. Location coordinates,
+            dates, and user-entered notes may be stored
+            to provide location recording, map display,
+            search, and history management features.
+        </p>
+        <p>
+            The App does not continuously track your location
+            in the background. Location permission can be
+            revoked at any time in your device settings.
+        </p>
 
-<h2>Contact</h2>
-<p>
-    Email: decafsoft@gmail.com
-</p>
-```
+        <h2>2. Data Storage and Retention</h2>
+        <p>
+            Your saved location records and notes are stored
+            locally on your device and retained until you
+            delete them.
+            DecafSoft does not maintain a separate server
+            database containing your personal location history.
+        </p>
+        <p>
+            Exported or backed-up data is stored in the
+            destination you select and remains under your control.
+        </p>
+
+        <h2>3. Third-Party Services</h2>
+        <p>
+            The App uses Google Maps Platform and Google AdMob
+            to provide map functionality and advertisements.
+            These services may process information such as
+            IP addresses, approximate location, device
+            identifiers, app interactions, and diagnostic data
+            for service operation, advertising, analytics,
+            and fraud prevention.
+        </p>
+        <p>
+            Information processed by these services is subject
+            to Google's privacy policies.
+        </p>
+        <ul>
+            <li>
+                <a href="https://policies.google.com/privacy">
+                    Google Privacy Policy
+                </a>
+            </li>
+            <li>
+                <a href="https://policies.google.com/technologies/ads">
+                    Google Advertising Privacy
+                </a>
+            </li>
+        </ul>
+
+        <h2>4. Data Sharing and Security</h2>
+        <p>
+            DecafSoft does not sell your personal location
+            records. Information may be transmitted to
+            third-party service providers as necessary
+            to provide maps and advertising services.
+        </p>
+        <p>
+            Third-party services may process information
+            outside your country of residence.
+            We take reasonable measures to protect your
+            information against unauthorized access.
+        </p>
+
+        <h2>5. User Rights and Data Deletion</h2>
+        <p>
+            You can manage or delete your saved location
+            records within the App.
+            Locally stored app data can also be removed
+            by clearing the App's data in Android settings.
+            Separately exported backup files must be
+            deleted manually.
+        </p>
+        <p>
+            You can manage location permissions and
+            advertising preferences through your device
+            settings. For privacy-related requests,
+            please contact us using the email below.
+        </p>
+
+        <h2>6. Changes to This Privacy Policy</h2>
+        <p>
+            This Privacy Policy may be updated when the App's
+            features, services, or applicable requirements
+            change. Updates will be published on this page
+            with a revised date.
+        </p>
+
+        <h2>7. Contact Us</h2>
+        <p>
+            If you have any questions or requests regarding
+            your privacy, please contact us.
+        </p>
+        <p>
+            Developer: DecafSoft<br>
+            Email:
+            <a href="mailto:decafsoft@gmail.com">
+                decafsoft@gmail.com
+            </a>
+        </p>
+
+    </main>
+
+    <!-- Korean -->
+    <main id="ko" lang="ko" hidden>
+
+        <div class="app-name">어디 갔었지? (Where Was I?)</div>
+        <h1>개인정보처리방침</h1>
+        <p class="date">최종 수정일: 2026년 12월 9일</p>
+
+        <p>
+            DecafSoft는 이용자의 개인정보를 중요하게 생각합니다.
+            본 개인정보처리방침은 어디 갔었지? 앱(이하 "앱")의
+            개인정보 처리에 관한 사항을 안내합니다.
+        </p>
+
+        <h2>1. 개인정보 수집 및 이용 목적</h2>
+        <p>
+            앱은 이용자가 장소를 기록할 때 기기의 위치정보에
+            접근합니다. 위치 좌표, 기록 날짜 및 이용자가 입력한
+            메모는 장소 기록, 지도 표시, 검색 및 방문 기록
+            관리 기능을 제공하기 위해 저장될 수 있습니다.
+        </p>
+        <p>
+            앱은 백그라운드에서 이용자의 위치를 지속적으로
+            추적하지 않습니다. 위치 접근 권한은 기기 설정에서
+            언제든지 철회할 수 있습니다.
+        </p>
+
+        <h2>2. 개인정보 저장 및 보유 기간</h2>
+        <p>
+            저장된 위치정보와 메모는 이용자의 기기 내부에
+            저장되며, 이용자가 삭제할 때까지 보관됩니다.
+            DecafSoft는 이용자의 개인 위치 기록을 저장하는
+            별도의 서버 데이터베이스를 운영하지 않습니다.
+        </p>
+        <p>
+            내보내기 또는 백업한 데이터는 이용자가 선택한
+            저장 위치에 보관되며 이용자가 직접 관리합니다.
+        </p>
+
+        <h2>3. 외부 서비스 이용</h2>
+        <p>
+            앱은 지도 기능 및 광고 제공을 위해 Google Maps
+            Platform과 Google AdMob을 이용합니다.
+            해당 서비스는 서비스 운영, 광고, 통계 분석 및
+            부정 사용 방지를 위해 IP 주소, 대략적인 위치정보,
+            기기 식별자, 앱 이용 정보 및 진단 정보를
+            처리할 수 있습니다.
+        </p>
+        <p>
+            외부 서비스의 정보 처리에는 Google의
+            개인정보처리방침이 적용됩니다.
+        </p>
+        <ul>
+            <li>
+                <a href="https://policies.google.com/privacy?hl=ko">
+                    Google 개인정보처리방침
+                </a>
+            </li>
+            <li>
+                <a href="https://policies.google.com/technologies/ads?hl=ko">
+                    Google 광고 개인정보 보호
+                </a>
+            </li>
+        </ul>
+
+        <h2>4. 개인정보 제공 및 보호</h2>
+        <p>
+            DecafSoft는 이용자의 개인 위치 기록을 판매하지
+            않습니다. 다만 지도 및 광고 기능을 제공하는 데
+            필요한 정보는 외부 서비스 제공자에게 전송될 수
+            있습니다.
+        </p>
+        <p>
+            외부 서비스 제공자는 이용자의 거주 국가 외의
+            지역에서 정보를 처리할 수 있습니다.
+            당사는 무단 접근으로부터 개인정보를 보호하기
+            위해 합리적인 보호 조치를 취합니다.
+        </p>
+
+        <h2>5. 이용자의 권리 및 데이터 삭제</h2>
+        <p>
+            이용자는 앱에서 저장된 위치 기록을 직접 관리하거나
+            삭제할 수 있습니다. Android 설정에서 앱 데이터를
+            삭제하여 기기 내부에 저장된 정보를 제거할 수도
+            있습니다. 별도로 내보낸 백업 파일은 이용자가
+            직접 삭제해야 합니다.
+        </p>
+        <p>
+            위치 접근 권한 및 광고 관련 설정은 기기 설정에서
+            관리할 수 있습니다. 개인정보에 관한 문의 및
+            권리 행사 요청은 아래 이메일로 접수할 수 있습니다.
+        </p>
+
+        <h2>6. 개인정보처리방침 변경</h2>
+        <p>
+            앱의 기능, 이용 서비스 또는 관련 규정의 변경에
+            따라 본 개인정보처리방침이 수정될 수 있습니다.
+            변경 사항은 최종 수정일과 함께 본 페이지에
+            게시됩니다.
+        </p>
+
+        <h2>7. 개인정보 관련 문의</h2>
+        <p>
+            개인정보 보호와 관련한 문의 또는 요청 사항은
+            아래 연락처로 문의해 주시기 바랍니다.
+        </p>
+        <p>
+            개발자: DecafSoft<br>
+            이메일:
+            <a href="mailto:decafsoft@gmail.com">
+                decafsoft@gmail.com
+            </a>
+        </p>
+
+    </main>
+
+    <footer>
+        &copy; 2026 DecafSoft. All rights reserved.
+    </footer>
+
+</div>
+
+<script>
+    function setLanguage(lang) {
+        const isEnglish = lang === 'en';
+
+        document.getElementById('en').hidden = !isEnglish;
+        document.getElementById('ko').hidden = isEnglish;
+
+        document.getElementById('btn-en')
+            .classList.toggle('active', isEnglish);
+
+        document.getElementById('btn-ko')
+            .classList.toggle('active', !isEnglish);
+
+        document.getElementById('btn-en')
+            .setAttribute('aria-pressed', String(isEnglish));
+
+        document.getElementById('btn-ko')
+            .setAttribute('aria-pressed', String(!isEnglish));
+
+        document.documentElement.lang = lang;
+
+        document.title = isEnglish
+            ? 'Where Was I? - Privacy Policy'
+            : '어디 갔었지? - 개인정보처리방침';
+    }
+
+    setLanguage('en');
+</script>
 
 </body>
 </html>
